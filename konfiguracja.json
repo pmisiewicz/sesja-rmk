@@ -1,7 +1,7 @@
 {
-  "najnowsza_wersja": "0.2.13",
+  "najnowsza_wersja": "0.2.14",
   "link": "https://github.com/pmisiewicz/sesja-rmk/releases/latest/download/SesjaRMK-windows.zip",
-  "opis": "Sesja na żywo kończy się sama także wtedy, gdy transmisja stanie bez planszy testowej.",
+  "opis": "Pewniejszy zapis sesji: bez utraty końcówki przy zamykaniu, poprawne głosowania z BIP, gdy aplikację włączono w trakcie obrad, i szybsze zamykanie.",
   "slownik": [
     "Gibała",
     "Wałachowski",
