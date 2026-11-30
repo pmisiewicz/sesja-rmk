@@ -1,7 +1,7 @@
 {
-  "najnowsza_wersja": "0.2.14",
+  "najnowsza_wersja": "0.2.15",
   "link": "https://github.com/pmisiewicz/sesja-rmk/releases/latest/download/SesjaRMK-windows.zip",
-  "opis": "Pewniejszy zapis sesji: bez utraty końcówki przy zamykaniu, poprawne głosowania z BIP, gdy aplikację włączono w trakcie obrad, i szybsze zamykanie.",
+  "opis": "Podsumowanie sesji opisuje też projekty czytane przy wnioskach o wprowadzenie do porządku obrad (np. w trybie nagłym).",
   "slownik": [
     "Gibała",
     "Wałachowski",
