@@ -1,7 +1,7 @@
 {
-  "najnowsza_wersja": "0.2.15",
+  "najnowsza_wersja": "0.2.16",
   "link": "https://github.com/pmisiewicz/sesja-rmk/releases/latest/download/SesjaRMK-windows.zip",
-  "opis": "Podsumowanie sesji opisuje też projekty czytane przy wnioskach o wprowadzenie do porządku obrad (np. w trybie nagłym).",
+  "opis": "Poprawki stabilności transkrypcji na żywo, podsumowań AI, głosowań z BIP i eksportu PDF oraz przycisk „Przewiń na koniec” w zakończonej sesji.",
   "slownik": [
     "Gibała",
     "Wałachowski",
