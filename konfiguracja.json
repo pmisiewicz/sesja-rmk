@@ -1,7 +1,7 @@
 {
-  "najnowsza_wersja": "0.2.12",
+  "najnowsza_wersja": "0.2.13",
   "link": "https://github.com/pmisiewicz/sesja-rmk/releases/latest/download/SesjaRMK-windows.zip",
-  "opis": "Krótsze i dokładniejsze podsumowanie sesji w PDF (wyniki głosowań bez list imiennych i godzin) oraz numery punktów obrad zgodne z BIP.",
+  "opis": "Sesja na żywo kończy się sama także wtedy, gdy transmisja stanie bez planszy testowej.",
   "slownik": [
     "Gibała",
     "Wałachowski",
