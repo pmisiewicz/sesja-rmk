@@ -1,7 +1,7 @@
 {
-  "najnowsza_wersja": "0.2.16",
+  "najnowsza_wersja": "0.2.17",
   "link": "https://github.com/pmisiewicz/sesja-rmk/releases/latest/download/SesjaRMK-windows.zip",
-  "opis": "Poprawki stabilności transkrypcji na żywo, podsumowań AI, głosowań z BIP i eksportu PDF oraz przycisk „Przewiń na koniec” w zakończonej sesji.",
+  "opis": "Naprawa połączenia z transmisją i BIP na komputerach, na których aplikacja zgłaszała błąd certyfikatu – zapis sesji znowu startuje sam.",
   "slownik": [
     "Gibała",
     "Wałachowski",
